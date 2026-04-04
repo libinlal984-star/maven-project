@@ -1,0 +1,6 @@
+com\yit\demo\AppConfig$JacksonMessagePackProvider.class
+com\yit\demo\App.class
+com\yit\demo\AppConfig$JerseyConfig.class
+com\yit\demo\AppConfig.class
+com\yit\demo\CalcEndpoint.class
+com\yit\demo\CalcEndpoint$Result.class

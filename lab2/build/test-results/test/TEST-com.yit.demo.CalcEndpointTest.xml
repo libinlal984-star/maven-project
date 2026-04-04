@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.yit.demo.CalcEndpointTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-03-12T06:55:12" hostname="SYS-05" time="0.993">
+  <properties/>
+  <testcase name="testCalc" classname="com.yit.demo.CalcEndpointTest" time="0.993"/>
+  <system-out><![CDATA[12:25:09.484 [Test worker] DEBUG o.s.t.c.j.SpringJUnit4ClassRunner - SpringJUnit4ClassRunner constructor called with [class com.yit.demo.CalcEndpointTest]
+12:25:09.495 [Test worker] DEBUG o.s.test.context.BootstrapUtils - Instantiating TestContextBootstrapper from class [org.springframework.test.context.web.WebTestContextBootstrapper]
+12:25:09.514 [Test worker] DEBUG o.s.t.c.w.WebTestContextBootstrapper - Found explicit ContextLoader class [org.springframework.boot.test.SpringApplicationContextLoader] for context configuration attributes [ContextConfigurationAttributes@3e694b3f declaringClass = 'com.yit.demo.CalcEndpointTest', classes = '{class com.yit.demo.App}', locations = '{}', inheritLocations = true, initializers = '{}', inheritInitializers = true, name = [null], contextLoaderClass = 'org.springframework.boot.test.SpringApplicationContextLoader']
+12:25:09.521 [Test worker] DEBUG o.s.t.c.support.ActiveProfilesUtils - Could not find an 'annotation declaring class' for annotation type [org.springframework.test.context.ActiveProfiles] and class [com.yit.demo.CalcEndpointTest]
+12:25:09.526 [Test worker] INFO  o.s.t.c.w.WebTestContextBootstrapper - Could not instantiate TestExecutionListener [org.springframework.test.context.transaction.TransactionalTestExecutionListener]. Specify custom listener classes or make the default listener classes (and their required dependencies) available. Offending class: [org/springframework/transaction/interceptor/TransactionAttributeSource]
+12:25:09.527 [Test worker] INFO  o.s.t.c.w.WebTestContextBootstrapper - Could not instantiate TestExecutionListener [org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener]. Specify custom listener classes or make the default listener classes (and their required dependencies) available. Offending class: [org/springframework/transaction/interceptor/TransactionAttribute]
+12:25:09.527 [Test worker] INFO  o.s.t.c.w.WebTestContextBootstrapper - Using TestExecutionListeners: [org.springframework.boot.test.IntegrationTestPropertiesListener@3b69e7d1, org.springframework.test.context.support.DependencyInjectionTestExecutionListener@815b41f, org.springframework.test.context.support.DirtiesContextTestExecutionListener@5542c4ed]
+12:25:09.529 [Test worker] DEBUG o.s.t.annotation.ProfileValueUtils - Retrieved @ProfileValueSourceConfiguration [null] for test class [com.yit.demo.CalcEndpointTest]
+12:25:09.530 [Test worker] DEBUG o.s.t.annotation.ProfileValueUtils - Retrieved ProfileValueSource type [class org.springframework.test.annotation.SystemProfileValueSource] for class [com.yit.demo.CalcEndpointTest]
+12:25:09.530 [Test worker] DEBUG o.s.t.annotation.ProfileValueUtils - Retrieved @ProfileValueSourceConfiguration [null] for test class [com.yit.demo.CalcEndpointTest]
+12:25:09.531 [Test worker] DEBUG o.s.t.annotation.ProfileValueUtils - Retrieved ProfileValueSource type [class org.springframework.test.annotation.SystemProfileValueSource] for class [com.yit.demo.CalcEndpointTest]
+12:25:09.533 [Test worker] DEBUG o.s.t.annotation.ProfileValueUtils - Retrieved @ProfileValueSourceConfiguration [null] for test class [com.yit.demo.CalcEndpointTest]
+12:25:09.533 [Test worker] DEBUG o.s.t.annotation.ProfileValueUtils - Retrieved ProfileValueSource type [class org.springframework.test.annotation.SystemProfileValueSource] for class [com.yit.demo.CalcEndpointTest]
+12:25:09.665 [Test worker] DEBUG o.s.test.util.ReflectionTestUtils - Getting field [mergedContextConfiguration] from target [[DefaultTestContext@37d4349f testClass = CalcEndpointTest, testInstance = com.yit.demo.CalcEndpointTest@434a63ab, testMethod = [null], testException = [null], mergedContextConfiguration = [WebMergedContextConfiguration@6e0f5f7f testClass = CalcEndpointTest, locations = '{}', classes = '{class com.yit.demo.App}', contextInitializerClasses = '[]', activeProfiles = '{}', propertySourceLocations = '{}', propertySourceProperties = '{}', resourceBasePath = 'src/main/webapp', contextLoader = 'org.springframework.boot.test.SpringApplicationContextLoader', parent = [null]]]]
+12:25:09.666 [Test worker] DEBUG o.s.test.util.ReflectionTestUtils - Setting field [propertySourceProperties] of type [null] on target [[WebMergedContextConfiguration@6e0f5f7f testClass = CalcEndpointTest, locations = '{}', classes = '{class com.yit.demo.App}', contextInitializerClasses = '[]', activeProfiles = '{}', propertySourceLocations = '{}', propertySourceProperties = '{}', resourceBasePath = 'src/main/webapp', contextLoader = 'org.springframework.boot.test.SpringApplicationContextLoader', parent = [null]]] to value [[Ljava.lang.String;@3c7f66c4]
+12:25:09.667 [Test worker] DEBUG o.s.t.c.s.DependencyInjectionTestExecutionListener - Performing dependency injection for test context [[DefaultTestContext@37d4349f testClass = CalcEndpointTest, testInstance = com.yit.demo.CalcEndpointTest@434a63ab, testMethod = [null], testException = [null], mergedContextConfiguration = [WebMergedContextConfiguration@6e0f5f7f testClass = CalcEndpointTest, locations = '{}', classes = '{class com.yit.demo.App}', contextInitializerClasses = '[]', activeProfiles = '{}', propertySourceLocations = '{}', propertySourceProperties = '{server.port:0, org.springframework.boot.test.IntegrationTest=true}', resourceBasePath = 'src/main/webapp', contextLoader = 'org.springframework.boot.test.SpringApplicationContextLoader', parent = [null]]]].
+12:25:09.742 [Test worker] DEBUG o.s.core.env.StandardEnvironment - Adding [systemProperties] PropertySource with lowest search precedence
+12:25:09.743 [Test worker] DEBUG o.s.core.env.StandardEnvironment - Adding [systemEnvironment] PropertySource with lowest search precedence
+12:25:09.744 [Test worker] DEBUG o.s.core.env.StandardEnvironment - Initialized StandardEnvironment with PropertySources [systemProperties,systemEnvironment]
+12:25:09.744 [Test worker] DEBUG o.s.core.env.StandardEnvironment - Adding [integrationTest] PropertySource with search precedence immediately lower than [systemEnvironment]
+2026-03-12 12:25:09.992  INFO 7596 --- [    Test worker] org.eclipse.jetty.util.log               : Logging initialized @1475ms
+2026-03-12 12:25:10.029  INFO 7596 --- [    Test worker] com.yit.demo.CalcEndpointTest            : Starting CalcEndpointTest on SYS-05 with PID 7596 (C:\Users\Student\Desktop\mavenProject_batchA\lab2\build\classes\java\test started by Student in C:\Users\Student\Desktop\mavenProject_batchA\lab2)
+2026-03-12 12:25:10.227  INFO 7596 --- [    Test worker] ationConfigEmbeddedWebApplicationContext : Refreshing org.springframework.boot.context.embedded.AnnotationConfigEmbeddedWebApplicationContext@50de186c: startup date [Thu Mar 12 12:25:10 IST 2026]; root of context hierarchy
+2026-03-12 12:25:10.900  INFO 7596 --- [    Test worker] f.a.AutowiredAnnotationBeanPostProcessor : JSR-330 'javax.inject.Inject' annotation found and supported for autowiring
+2026-03-12 12:25:11.241  INFO 7596 --- [    Test worker] e.j.JettyEmbeddedServletContainerFactory : Server initialized with port: 0
+2026-03-12 12:25:11.244  INFO 7596 --- [    Test worker] org.eclipse.jetty.server.Server          : jetty-9.2.13.v20150730
+2026-03-12 12:25:11.350  INFO 7596 --- [    Test worker] /                                        : Initializing Spring embedded WebApplicationContext
+2026-03-12 12:25:11.351  INFO 7596 --- [    Test worker] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 1127 ms
+2026-03-12 12:25:11.519  INFO 7596 --- [    Test worker] o.s.b.c.embedded.FilterRegistrationBean  : Mapping filter: 'characterEncodingFilter' to: [/*]
+2026-03-12 12:25:11.520  INFO 7596 --- [    Test worker] o.s.b.c.embedded.FilterRegistrationBean  : Mapping filter: 'requestContextFilter' to: [/*]
+2026-03-12 12:25:11.521  INFO 7596 --- [    Test worker] o.s.b.c.e.ServletRegistrationBean        : Mapping servlet: 'jerseyServlet' to [/*]
+2026-03-12 12:25:11.730  INFO 7596 --- [    Test worker] o.e.jetty.server.handler.ContextHandler  : Started o.s.b.c.e.j.JettyEmbeddedWebAppContext@6601cc93{/,null,AVAILABLE}
+2026-03-12 12:25:11.730  INFO 7596 --- [    Test worker] org.eclipse.jetty.server.Server          : Started @3213ms
+2026-03-12 12:25:12.543  INFO 7596 --- [    Test worker] o.eclipse.jetty.server.ServerConnector   : Started ServerConnector@1e95b653{HTTP/1.1}{0.0.0.0:50962}
+2026-03-12 12:25:12.545  INFO 7596 --- [    Test worker] .s.b.c.e.j.JettyEmbeddedServletContainer : Jetty started on port(s) 50962 (http/1.1)
+2026-03-12 12:25:12.547  INFO 7596 --- [    Test worker] com.yit.demo.CalcEndpointTest            : Started CalcEndpointTest in 2.797 seconds (JVM running for 4.031)
+Request method:	GET
+Request path:	http://localhost:50962/calc?left=100&right=200
+Proxy:			<none>
+Request params:	left=100
+				right=200
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Multiparts:		<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Thu, 12 Mar 2026 06:55:13 GMT
+Content-Type: application/x-msgpack; charset=UTF-8
+Content-Length: 25
+Server: Jetty(9.2.13.v20150730)
+
+??leftd?right??answer??,
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
